@@ -62,3 +62,16 @@ This project performs exploratory data analysis (EDA) on a Spotify dataset to un
 
 ## 📁 Project Structure
 
+Spotify-Data-Analysis/
+│
+├── DataSet/
+│   └── data.csv                     # Spotify dataset used for analysis
+│
+├── images/
+│   ├── Feature Correlation Heatmap.png        # Correlation between audio features
+│   ├── Liked Vs Disliked.png                  # Comparison of liked vs disliked songs
+│   └── Top 10 Imp Features for Prediction.png # Important features for prediction
+│
+├── SPOTIFY_PROJECT1.ipynb           # Main Jupyter notebook with analysis
+└── README.md                        # Project documentation
+
