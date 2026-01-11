@@ -61,7 +61,7 @@ This project performs exploratory data analysis (EDA) on a Spotify dataset to un
 ---
 
 ## 📁 Project Structure
-
+```text
 Spotify-Data-Analysis/
 │
 ├── DataSet/
